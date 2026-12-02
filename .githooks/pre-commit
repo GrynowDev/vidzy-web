@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Auto-syncs sitemap.xml and sitemap.html before every commit that
+# touches page content, so the sitemaps never drift out of date.
+#
+# Installed via: git config core.hooksPath .githooks
+set -euo pipefail
+
+cd "$(git rev-parse --show-toplevel)"
+
+# Skip entirely for commits that can't affect the sitemap (css/js/image
+# only changes) — keeps unrelated commits fast.
+if ! git diff --cached --name-only --diff-filter=ACMR | grep -qE '\.html$|^sitemap\.xml$|^sitemap\.html$'; then
+  exit 0
+fi
+
+echo "Syncing sitemap.xml / sitemap.html..."
+python3 scripts/sitemap_sync.py --quiet
+
+git add sitemap.xml sitemap.html

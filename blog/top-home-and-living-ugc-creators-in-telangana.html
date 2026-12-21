@@ -598,8 +598,29 @@ background: #fff;
     margin: 2px 0 0;
     line-height: 1.3;
 }
+        /* ---------- Cost to collaborate (lead CTA, prices blurred) ---------- */
+        .collab-cost-card { grid-column: 1/-1; background: #fdeef1; border: 1px solid #f7c9d4; border-radius: var(--radius-md); padding: 14px 16px; }
+        .collab-cost-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+        .collab-cost-heading { display: flex; flex-direction: column; gap: 2px; }
+        .collab-cost-title { margin: 0 !important; font-size: 15px !important; font-weight: 700; color: #b3123a; }
+        .collab-cost-sub { font-size: 11px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--gray-500); }
+        .collab-cost-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+        .collab-cost-item { display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1px solid #f7c9d4; border-radius: var(--radius-sm); padding: 8px; min-width: 0; }
+        .collab-cost-item .label { display: block; font-size: 12px; font-weight: 600; color: var(--gray-500); }
+        .collab-cost-item .sublabel { font-size: 10.5px; color: var(--gray-500); opacity: .8; }
+        .collab-cost-item .price { display: block; margin-top: 2px; font-size: 11px; font-weight: 800; color: var(--ink); }
+        .collab-cost-item .price-skeleton { display: block; margin-top: 6px; height: 16px; width: 68%; border-radius: 5px; background: #d4d4d4; user-select: none; pointer-events: none; filter: blur(4px); opacity: .75; pointer-events: none; user-select: none; max-height: 40px; overflow: hidden; }
+        .collab-cost-item .quote-badge { align-self: flex-start; margin-top: 2px; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--gray-100); color: var(--gray-500); }
+        .collab-cost-item .quote-badge.badge-verified { background: #e8f7f0; color: #14915f; }
+        .collab-cost-item .quote-badge.badge-range { background: #fdf4e3; color: #b7791f; }
+        .collab-cost-btn { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; white-space: nowrap; text-align: center; background: var(--ink); color: #fff !important; font-weight: 700; font-size: 13px; padding: 7px 14px; border-radius: 999px; text-decoration: none !important; transition: background-color .15s ease; }
+        .collab-cost-btn:hover { background: #2a2a2a; }
+        @media (max-width: 640px) {
+            .collab-cost-card { padding: 12px; }
+            .collab-cost-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+        }
         .stat-card.locked { position: relative; overflow: hidden; }
-        .stat-card.locked .stat-content { filter: blur(6px); user-select: none; pointer-events: none; max-height: 110px; overflow: hidden; }
+        .stat-card.locked .stat-content { filter: blur(4px); opacity: .75; user-select: none; pointer-events: none; max-height: 40px; overflow: hidden; }
         /* No lock icon: the blurred card just shows a "Start a Free Trial to
            Unlock" button that fades in on hover. */
         .lock-overlay {
@@ -720,6 +741,18 @@ background: #fff;
         .gb-modal-success p { font-size: 14.5px; color: #6b7280; }
 
         @media only screen and (min-width: 1200px) {
+
+            .blog-content p,
+            .blog-content ul.content-list li,
+            .blog-content ol.content-list li,
+            ul.posted-on li,
+            div#toc_container ul li a {
+                font-size: 14px !important;
+                font-weight: 600;
+            }
+        }
+
+        @media only screen and (min-width: 1200px) {
             .blog-content .container {
                 max-width: 1160px;
             }
@@ -762,8 +795,8 @@ background: #fff;
       "url": "https://www.vidzy.in/assets/images/vidzy-logo.webp"
     }
   },
-  "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10"
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21"
 }
   </script>
 </head>
@@ -781,7 +814,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="col-lg-6">
           <h1>Top Home And Living UGC Creators in Telangana on Instagram</h1>
           <ul class="posted-on">
-            <li> Posted On : 10-12-2026 </li>
+            <li> Posted On : 21-12-2026 </li>
           </ul>
           <ul class="header-social-media">
             <li>
@@ -806,17 +839,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         <li><a href="#creator-7" class="side-link">7. Baby Food &amp; Parenting | Mom of 2</a></li>
                                         <li><a href="#creator-8" class="side-link">8. pooja shetty</a></li>
                                         <li><a href="#creator-9" class="side-link">9. Researcher DRAGON</a></li>
-                                        <li><a href="#creator-10" class="side-link">10. Shaivee &amp; Mama (Anjali)  | Toddler Lifestyle 🌸</a></li>
-                                        <li><a href="#creator-11" class="side-link">11. Mounika</a></li>
-                                        <li><a href="#creator-12" class="side-link">12. Poonam Panchey | Hyderabad mom blogger</a></li>
-                                        <li><a href="#creator-13" class="side-link">13. Tejashree R Singh</a></li>
-                                        <li><a href="#creator-14" class="side-link">14. Poonam Panchey | Hyderabad mom blogger</a></li>
-                                        <li><a href="#creator-15" class="side-link">15. Aamani Reddy</a></li>
-                                        <li><a href="#creator-16" class="side-link">16. Khushi | Lifestyle &amp; UGC Creator</a></li>
-                                        <li><a href="#creator-17" class="side-link">17. Hareeswari Lokesh | Pregnancy, Baby Food &amp; Parenting</a></li>
-                                        <li><a href="#creator-18" class="side-link">18. Shaheen Fatima</a></li>
-                                        <li><a href="#creator-19" class="side-link">19. Pooja Sharma</a></li>
-                                        <li><a href="#creator-20" class="side-link">20. Mansi and Harshit</a></li>
+                                        <li><a href="#creator-10" class="side-link">10. Mounika</a></li>
+                                        <li><a href="#creator-11" class="side-link">11. Poonam Panchey | Hyderabad mom blogger</a></li>
+                                        <li><a href="#creator-12" class="side-link">12. Tejashree R Singh</a></li>
+                                        <li><a href="#creator-13" class="side-link">13. Poonam Panchey</a></li>
+                                        <li><a href="#creator-14" class="side-link">14. Aamani Reddy</a></li>
+                                        <li><a href="#creator-15" class="side-link">15. Khushi | Lifestyle &amp; UGC Creator</a></li>
+                                        <li><a href="#creator-16" class="side-link">16. Hareeswari Lokesh | Pregnancy, Baby Food &amp; Parenting</a></li>
+                                        <li><a href="#creator-17" class="side-link">17. Shaheen Fatima | UGC and Mom creator</a></li>
+                                        <li><a href="#creator-18" class="side-link">18. Prasanna Bhavani | Mom Blogger | Family | Lifestyle | UK</a></li>
+                                        <li><a href="#creator-19" class="side-link">19. Samhitha 🎀</a></li>
+                                        <li><a href="#creator-20" class="side-link">20. Pooja Sharma</a></li>
                             </ul>
           </div>
         </div>
@@ -831,7 +864,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="row">
         <div class="col-lg-12">
 
-            <p>Struggling to find the right Home And Living UGC Creators in Telangana for your next Instagram campaign? Manually vetting creators is time-consuming and often unreliable. That's why we've done the work for you. We analyzed 270 Home And Living UGC Creators in Telangana on Instagram and ranked them by follower count, audience demographics, engagement rate, average likes, brand collaboration history, and more.</p>
+            <p>Struggling to find the right Home And Living UGC Creators in Telangana for your next Instagram campaign? Manually vetting creators is time-consuming and often unreliable. That's why we've done the work for you. We analyzed 15.4k Home And Living UGC Creators in Telangana on Instagram and ranked them by follower count, audience demographics, engagement rate, average likes, brand collaboration history, and more.</p>
             <p>Explore the top 20 Home And Living UGC Creators in Telangana on Instagram, each with an audience primarily based in Telangana. Use custom search and advanced filters to find creators who match your brand's exact objectives.</p>
 
             <h2><span id="top-home-and-living-influencers-in-telangana">Top Home And Living UGC Creators in Telangana on Instagram </span></h2>
@@ -848,17 +881,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         <li><a href="#creator-7" class="side-link">7. Baby Food &amp; Parenting | Mom of 2</a></li>
                                         <li><a href="#creator-8" class="side-link">8. pooja shetty</a></li>
                                         <li><a href="#creator-9" class="side-link">9. Researcher DRAGON</a></li>
-                                        <li><a href="#creator-10" class="side-link">10. Shaivee &amp; Mama (Anjali)  | Toddler Lifestyle 🌸</a></li>
-                                        <li><a href="#creator-11" class="side-link">11. Mounika</a></li>
-                                        <li><a href="#creator-12" class="side-link">12. Poonam Panchey | Hyderabad mom blogger</a></li>
-                                        <li><a href="#creator-13" class="side-link">13. Tejashree R Singh</a></li>
-                                        <li><a href="#creator-14" class="side-link">14. Poonam Panchey | Hyderabad mom blogger</a></li>
-                                        <li><a href="#creator-15" class="side-link">15. Aamani Reddy</a></li>
-                                        <li><a href="#creator-16" class="side-link">16. Khushi | Lifestyle &amp; UGC Creator</a></li>
-                                        <li><a href="#creator-17" class="side-link">17. Hareeswari Lokesh | Pregnancy, Baby Food &amp; Parenting</a></li>
-                                        <li><a href="#creator-18" class="side-link">18. Shaheen Fatima</a></li>
-                                        <li><a href="#creator-19" class="side-link">19. Pooja Sharma</a></li>
-                                        <li><a href="#creator-20" class="side-link">20. Mansi and Harshit</a></li>
+                                        <li><a href="#creator-10" class="side-link">10. Mounika</a></li>
+                                        <li><a href="#creator-11" class="side-link">11. Poonam Panchey | Hyderabad mom blogger</a></li>
+                                        <li><a href="#creator-12" class="side-link">12. Tejashree R Singh</a></li>
+                                        <li><a href="#creator-13" class="side-link">13. Poonam Panchey</a></li>
+                                        <li><a href="#creator-14" class="side-link">14. Aamani Reddy</a></li>
+                                        <li><a href="#creator-15" class="side-link">15. Khushi | Lifestyle &amp; UGC Creator</a></li>
+                                        <li><a href="#creator-16" class="side-link">16. Hareeswari Lokesh | Pregnancy, Baby Food &amp; Parenting</a></li>
+                                        <li><a href="#creator-17" class="side-link">17. Shaheen Fatima | UGC and Mom creator</a></li>
+                                        <li><a href="#creator-18" class="side-link">18. Prasanna Bhavani | Mom Blogger | Family | Lifestyle | UK</a></li>
+                                        <li><a href="#creator-19" class="side-link">19. Samhitha 🎀</a></li>
+                                        <li><a href="#creator-20" class="side-link">20. Pooja Sharma</a></li>
                             </ul>
           </div>
 
@@ -932,6 +965,23 @@ Thank you for sending this beautiful traditional...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">41.1k</span>
@@ -1071,7 +1121,7 @@ Thank you for sending this beautiful traditional...</span>
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">🎤Live Host @amazondotin  ✨UGC creator, Home decor Enthusiast,  Plants, Handmade &amp; Indian aesthetics. 📍 Lucknowi in Hyderabad  DM 💌for collab</div></div>
+                        <div class="bio-box"><div class="bio-text">Swati Shukla specializes in warm, lived-in home aesthetic content, blending miniature vlogs with a keen focus on botanical decor and artisanal handmade goods. Her filming style emphasizes cozy, intentional styling that makes home products feel like essential parts of a curated lifestyle. She is an ideal partner for home and living brands, plant retailers, and interior decor labels seeking a grounded, accessible, and highly visual representation.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -1112,6 +1162,23 @@ Thank you for sending this beautiful traditional...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">14.4k</span>
@@ -1276,7 +1343,7 @@ Thank you for sending this beautiful traditional...</span>
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">🎨International Sand Artist|✨Live Sand Art Shows |⚡Speed Painter| 💎Live Glitter Art Portraits|✏️Illustrator|🎭Mimicry|🎬Actor |🏆 World Record Holder</div></div>
+                        <div class="bio-box"><div class="bio-text">Venugopal Artist translates complex performances into captivating short-form video, utilizing sand art, speed painting, and glitter portraits to document the creative process in real time. His content emphasizes fluid transformation and manual dexterity, offering a high-energy visual experience that holds viewer attention through pure skill. He is an ideal partner for lifestyle and home decor brands seeking dynamic, process-driven storytelling that highlights tactile craftsmanship and artistic innovation.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -1285,6 +1352,23 @@ Thank you for sending this beautiful traditional...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">1.4k</span>
@@ -1403,6 +1487,23 @@ Salon look in minutes with @drunk.hands
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">2.6k</span>
@@ -1518,7 +1619,7 @@ Salon look in minutes with @drunk.hands
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">📍Hyd, India  🏆 India’s Top Digital Creator ‘24   👑 Mrs Social &#x27;23 | Kids Stop Press ‘25 Awardee  𝙈𝙤𝙩𝙝𝙚𝙧𝙝𝙤𝙤𝙙 × 𝙎𝙩𝙮𝙡𝙚 × 𝙁𝙪𝙣 📩 for collab | UGC videos</div></div>
+                        <div class="bio-box"><div class="bio-text">Iti Khinchi elevates the motherhood and lifestyle niche by blending aesthetic home organization with practical, stylish parenting solutions. Her content focuses on clean, relatable daily routines that integrate family-friendly products into a polished household environment. This clear, organized approach makes her an ideal partner for baby nutrition, health-conscious food, and home living brands seeking to showcase their utility within a modern, design-focused family lifestyle.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -1555,6 +1656,23 @@ For me, making sure my daughter gets the right nutrition through these growing y
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">74.9k</span>
@@ -1721,7 +1839,7 @@ For me, making sure my daughter gets the right nutrition through these growing y
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">✨ 𝐏𝐚𝐫𝐞𝐧𝐭𝐢𝐧𝐠 | 𝐋𝐢𝐟𝐞𝐬𝐭𝐲𝐥𝐞 | 𝐄𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 🧿 🏆 𝙈𝙪𝙡𝙩𝙞𝙥𝙡𝙚 𝘼𝙬𝙖𝙧𝙙 𝙒𝙞𝙣𝙣𝙚𝙧 🎉 📧 / DM for Collabs / UGC 🤝 ✨ Managed by @madify.parenting 📍 Hyderabad 🇮🇳Telangana</div></div>
+                        <div class="bio-box"><div class="bio-text">Sunitha translates the complexities of modern parenting into practical, relatable home and lifestyle content. Her aesthetic favors authentic domestic settings over staged studio shots, grounding domestic advice in real-world application. This focus makes her an ideal partner for brands in the home decor, family nutrition, and healthcare sectors, as she effectively demonstrates how products integrate into the daily rhythms of a busy Indian household.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -1767,6 +1885,23 @@ Now we can check the authenticity of honey by scanning the QR code on “Nature�
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">94.7k</span>
@@ -1961,6 +2096,23 @@ A delicious little treat with a gooey chocolate centr...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">114.9k</span>
@@ -2026,7 +2178,7 @@ A delicious little treat with a gooey chocolate centr...</span>
 
                     </div>
                 </article>
-                <article class="influencer-card" id="creator-8" data-rank="8" data-followers="90000" data-views="58928">
+                <article class="influencer-card" id="creator-8" data-rank="8" data-followers="86000" data-views="58928">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -2035,11 +2187,6 @@ A delicious little treat with a gooey chocolate centr...</span>
                                 <div class="ig-avatar-clip">
                                     <iframe class="ig-avatar-iframe" src="https://www.instagram.com/pooja_creative14/embed/" loading="lazy" scrolling="no" title="pooja shetty on Instagram"></iframe>
                                 </div>
-                        <span class="verified-badge">
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
-                                <path d="M5 13l4 4L19 7" />
-                            </svg>
-                        </span>
                             </div>
                             <div class="profile-header-info">
                                 <h3>8. pooja shetty</h3>
@@ -2104,9 +2251,26 @@ Shop now at poorak....</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
-                            <span class="value">90.0k</span>
+                            <span class="value">86.0k</span>
                         </div>
 
                         <div class="stat-card stat-sm">
@@ -2248,7 +2412,7 @@ Shop now at poorak....</span>
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">🚀Aerospace Engineer, AI Drones Head✈️ Mythology Decoder 🔱 Guest Lecturer 🦾Writer 🌏India🗼France 🎥 Creator “Let’s Decode” ॐ DM for Collab/Promotions UGC</div></div>
+                        <div class="bio-box"><div class="bio-text">Researcher DRAGON bridges the gap between complex aerospace engineering and Indian mythology through high-concept, analytical storytelling. His content prioritizes technical precision and intellectual depth, turning scientific concepts and ancient narratives into accessible visual essays. This unique academic perspective makes him an ideal partner for technology, education, and innovation-focused brands that require a creator capable of translating sophisticated subject matter into compelling, credible narratives for curious audiences.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -2257,6 +2421,23 @@ Shop now at poorak....</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">104.3k</span>
@@ -2330,142 +2511,7 @@ Shop now at poorak....</span>
 
                     </div>
                 </article>
-                <article class="influencer-card" id="creator-10" data-rank="10" data-followers="4435" data-views="89492">
-
-                    <div class="profile-col">
-                    <div class="profile-panel">
-                        <div class="profile-header-row">
-                            <div class="avatar-wrap">
-                                <div class="ig-avatar-clip">
-                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/shaivee.in.spring/embed/" loading="lazy" scrolling="no" title="Shaivee &amp; Mama (Anjali)  | Toddler Lifestyle 🌸 on Instagram"></iframe>
-                                </div>
-                            </div>
-                            <div class="profile-header-info">
-                                <h3>10. Shaivee &amp; Mama (Anjali)  | Toddler Lifestyle 🌸</h3>
-                                <div class="profile-links">
-                                    <div class="link-row">
-                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                            <rect x="2" y="2" width="20" height="20" rx="5" />
-                                            <circle cx="12" cy="12" r="4" />
-                                            <circle cx="17.5" cy="6.5" r="1" />
-                                        </svg>
-                                        <a href="https://instagram.com/shaivee.in.spring" target="_blank" rel="nofollow">@shaivee.in.spring</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="bio-box"><div class="bio-text">📍Hyderabad |  🏡 Patna 🌻 a childhood diary through Mama’s eyes 💁🏻‍♀️Toddler • Parenting • Lifestyle  ✉️Collabs &amp; UGC : DM / shaiveekashyap@gmail.com</div></div>
-
-                        <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
-                    </div>
-
-                        <div class="stat-card stat-lg span-2 reels-section">
-                            <p class="stat-title">Top Performing Reels</p>
-                            <div class="reels-list">
-                            <a class="reel-item" href="https://www.instagram.com/reel/Df6GJ6fg4mx/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">My forever plus one, my little bestie and my favourite person to twin with ❤️✨ @kidoosleep 
-
-#momanddaughter #mamatwins #motherdaughterlove #momlife #littlebestie
-
-momanddaughter mamatwins motherdaugh...</span>
-                                <span class="reel-views">7.2k</span>
-                            </a>
-                            <a class="reel-item" href="https://www.instagram.com/reel/DcYLjLfT3YT/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">Motherhood is full of little moments, and having the right essentials can make them just a little easier. 🤍
-
-Loved discovering @momcozy and adding a little more comfort to our everyday mom life. ✨
-
-#m...</span>
-                                <span class="reel-views">11.9k</span>
-                            </a>
-                            <a class="reel-item" href="https://www.instagram.com/reel/Dc5VagDN4H5/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">A little less mom chaos, a little more Momcozy. 🤎✨
-
-Momversations, giggles, games, new connections and discovering essentials designed with moms in mind.
-
-Because motherhood is already a full-time job...</span>
-                                <span class="reel-views">878</span>
-                            </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="stats-grid">
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Followers / Subscribers</span>
-                            <span class="value">4.4k</span>
-                        </div>
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Eng Rate</span>
-                            <span class="value">9.04%</span>
-                        </div>
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Avg. Views</span>
-                            <span class="value">89.5k</span>
-                        </div>
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Audience Authenticity</span>
-                            <span class="value">0%</span>
-                        </div>
-
-                        <div class="stat-card stat-lg span-2 brand-collab-card">
-                            <p class="stat-title">Brand Collaboration</p>
-                            <div class="brand-collab-scroll">
-                                <div class="brand-collab-row">
-                            <div class="brand-card">
-                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="KIDOOSLEEP" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">K</span></div>
-                                <div class="brand-card-info">
-                                    <p class="brand-card-name" title="KIDOOSLEEP">KIDOOSLEEP</p>
-                                    <p class="brand-card-handle">@kidoosleep</p>
-                                </div>
-                            </div>
-                            <div class="brand-card">
-                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="MomcozyIndia" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">M</span></div>
-                                <div class="brand-card-info">
-                                    <p class="brand-card-name" title="MomcozyIndia">MomcozyIndia</p>
-                                    <p class="brand-card-handle">@momcozyindia</p>
-                                </div>
-                            </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="stat-card stat-lg locked">
-                            <p class="stat-title">Audience by Gender</p>
-                            <div class="stat-content">
-                                <p class="bar-caption">Male 0% &middot; Female 0%</p>
-                                <div class="bar-row male"><div class="fill" style="width:0%"></div></div>
-                                <div class="bar-row female"><div class="fill" style="width:0%"></div></div>
-                            </div>
-                            <div class="lock-overlay">
-                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
-                            </div>
-                        </div>
-
-                        <div class="stat-card stat-lg locked">
-                            <p class="stat-title">Audience Demographics</p>
-                            <div class="stat-content">
-                                <div class="taxonomy-block">
-                                    <p class="taxonomy-subtitle">By City</p>
-                                    <p class="bar-caption">No primary city data yet.</p>
-                                </div>
-                                <div class="taxonomy-block">
-                                    <p class="taxonomy-subtitle">By Age</p>
-                                    <div class="location-list"></div>
-                                </div>
-                            </div>
-                            <div class="lock-overlay">
-                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
-                            </div>
-                        </div>
-
-                    </div>
-                </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-11" data-rank="11" data-followers="5443" data-views="3620">
+                <article class="influencer-card" id="creator-10" data-rank="10" data-followers="5472" data-views="3620">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -2476,7 +2522,7 @@ Because motherhood is already a full-time job...</span>
                                 </div>
                             </div>
                             <div class="profile-header-info">
-                                <h3>11. Mounika</h3>
+                                <h3>10. Mounika</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -2490,10 +2536,7 @@ Because motherhood is already a full-time job...</span>
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">UGC creator 
-📍Hyderabad
-🌿Gardening Tips | DIY Fertilizers
-🪴Plant Care • Propagation • Growth Updates👉DM for collabs &amp; queries</div></div>
+                        <div class="bio-box"><div class="bio-text">UGC creator  📍Hyderabad 🌿Gardening Tips | DIY Fertilizers 🪴Plant Care • Propagation • Growth Updates👉DM for collabs &amp; queries</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -2519,9 +2562,26 @@ Let’s grow together! 💚
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
-                            <span class="value">5.4k</span>
+                            <span class="value">5.5k</span>
                         </div>
 
                         <div class="stat-card stat-sm">
@@ -2570,7 +2630,7 @@ Let’s grow together! 💚
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-12" data-rank="12" data-followers="106340" data-views="140525">
+                <article class="influencer-card gb-creator-hidden" id="creator-11" data-rank="11" data-followers="106340" data-views="140525">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -2586,7 +2646,7 @@ Let’s grow together! 💚
                         </span>
                             </div>
                             <div class="profile-header-info">
-                                <h3>12. Poonam Panchey | Hyderabad mom blogger</h3>
+                                <h3>11. Poonam Panchey | Hyderabad mom blogger</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -2665,6 +2725,23 @@ BUY 3kg ladies apparels and ...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">106.3k</span>
@@ -2801,7 +2878,7 @@ BUY 3kg ladies apparels and ...</span>
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-13" data-rank="13" data-followers="204054" data-views="580">
+                <article class="influencer-card gb-creator-hidden" id="creator-12" data-rank="12" data-followers="204054" data-views="580">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -2817,7 +2894,7 @@ BUY 3kg ladies apparels and ...</span>
                         </span>
                             </div>
                             <div class="profile-header-info">
-                                <h3>13. Tejashree R Singh</h3>
+                                <h3>12. Tejashree R Singh</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -2858,6 +2935,23 @@ And much more! I...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">204.1k</span>
@@ -2932,14 +3026,14 @@ And much more! I...</span>
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-14" data-rank="14" data-followers="98398" data-views="137611">
+                <article class="influencer-card gb-creator-hidden" id="creator-13" data-rank="13" data-followers="97280" data-views="137611">
 
                     <div class="profile-col">
                     <div class="profile-panel">
                         <div class="profile-header-row">
                             <div class="avatar-wrap">
                                 <div class="ig-avatar-clip">
-                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/poonampanchey.offical/embed/" loading="lazy" scrolling="no" title="Poonam Panchey | Hyderabad mom blogger on Instagram"></iframe>
+                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/poonampanchey.offical/embed/" loading="lazy" scrolling="no" title="Poonam Panchey on Instagram"></iframe>
                                 </div>
                         <span class="verified-badge">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
@@ -2948,7 +3042,7 @@ And much more! I...</span>
                         </span>
                             </div>
                             <div class="profile-header-info">
-                                <h3>14. Poonam Panchey | Hyderabad mom blogger</h3>
+                                <h3>13. Poonam Panchey</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -2962,9 +3056,7 @@ And much more! I...</span>
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">Parenting || lifestyle || Beauty || Fashion ||UGC
-Hyderabad || Bangalore || Mumbai || Vizag
-PR &amp; Event hosting  &amp; Guest listing</div></div>
+                        <div class="bio-box"><div class="bio-text">Poonam Panchey specializes in high-energy lifestyle content that bridges the gap between sophisticated fashion and relatable parenthood. Her work maintains a polished, event-ready aesthetic suitable for brands requiring a refined yet approachable spokesperson. Because she balances professional guest hosting experience with authentic domestic storytelling, she is an ideal partner for fashion, beauty, and premium family-oriented brands looking to elevate their visual brand identity.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -3006,9 +3098,26 @@ Because childhoo...</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
-                            <span class="value">98.4k</span>
+                            <span class="value">97.3k</span>
                         </div>
 
                         <div class="stat-card stat-sm">
@@ -3071,7 +3180,7 @@ Because childhoo...</span>
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-15" data-rank="15" data-followers="2060" data-views="5569">
+                <article class="influencer-card gb-creator-hidden" id="creator-14" data-rank="14" data-followers="2060" data-views="5569">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -3082,7 +3191,7 @@ Because childhoo...</span>
                                 </div>
                             </div>
                             <div class="profile-header-info">
-                                <h3>15. Aamani Reddy</h3>
+                                <h3>14. Aamani Reddy</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3121,6 +3230,23 @@ Bite into nostalgia with Ammama’s Pooris — where every poori feels like home
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">2.1k</span>
@@ -3186,7 +3312,7 @@ Bite into nostalgia with Ammama’s Pooris — where every poori feels like home
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-16" data-rank="16" data-followers="9889" data-views="4373">
+                <article class="influencer-card gb-creator-hidden" id="creator-15" data-rank="15" data-followers="9889" data-views="4373">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -3197,7 +3323,7 @@ Bite into nostalgia with Ammama’s Pooris — where every poori feels like home
                                 </div>
                             </div>
                             <div class="profile-header-info">
-                                <h3>16. Khushi | Lifestyle &amp; UGC Creator</h3>
+                                <h3>15. Khushi | Lifestyle &amp; UGC Creator</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3211,7 +3337,7 @@ Bite into nostalgia with Ammama’s Pooris — where every poori feels like home
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">certified yap girl 🎀 i create whatever i feel like 🤍 Lifestyle • Fashion • Travel • UGC Creator 📩 santukakhushi530@gmail.com</div></div>
+                        <div class="bio-box"><div class="bio-text">Khushi creates a candid, conversational aesthetic that bridges the gap between polished lifestyle photography and authentic daily living. Her content focuses on domestic spaces and home essentials, emphasizing a warm, relatable atmosphere that feels approachable rather than staged. She is an ideal partner for home decor, kitchenware, and lifestyle brands looking to integrate products naturally into the everyday routines of a modern Indian household.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -3249,6 +3375,23 @@ Good thing it doesn’t have to be complicated. 🤌🏻
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">9.9k</span>
@@ -3328,7 +3471,7 @@ Good thing it doesn’t have to be complicated. 🤌🏻
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-17" data-rank="17" data-followers="35542" data-views="9436">
+                <article class="influencer-card gb-creator-hidden" id="creator-16" data-rank="16" data-followers="35542" data-views="9436">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -3339,7 +3482,7 @@ Good thing it doesn’t have to be complicated. 🤌🏻
                                 </div>
                             </div>
                             <div class="profile-header-info">
-                                <h3>17. Hareeswari Lokesh | Pregnancy, Baby Food &amp; Parenting</h3>
+                                <h3>16. Hareeswari Lokesh | Pregnancy, Baby Food &amp; Parenting</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3362,6 +3505,23 @@ Good thing it doesn’t have to be complicated. 🤌🏻
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">35.5k</span>
@@ -3413,18 +3573,18 @@ Good thing it doesn’t have to be complicated. 🤌🏻
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-18" data-rank="18" data-followers="22030" data-views="11322">
+                <article class="influencer-card gb-creator-hidden" id="creator-17" data-rank="17" data-followers="27059" data-views="11322">
 
                     <div class="profile-col">
                     <div class="profile-panel">
                         <div class="profile-header-row">
                             <div class="avatar-wrap">
                                 <div class="ig-avatar-clip">
-                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/raising_zohran/embed/" loading="lazy" scrolling="no" title="Shaheen Fatima on Instagram"></iframe>
+                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/raising_zohran/embed/" loading="lazy" scrolling="no" title="Shaheen Fatima | UGC and Mom creator on Instagram"></iframe>
                                 </div>
                             </div>
                             <div class="profile-header-info">
-                                <h3>18. Shaheen Fatima</h3>
+                                <h3>17. Shaheen Fatima | UGC and Mom creator</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3466,9 +3626,26 @@ As a breastfeeding mom, I didn’t realise how important my own nutrition was un
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
-                            <span class="value">22.0k</span>
+                            <span class="value">27.1k</span>
                         </div>
 
                         <div class="stat-card stat-sm">
@@ -3531,7 +3708,308 @@ As a breastfeeding mom, I didn’t realise how important my own nutrition was un
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-19" data-rank="19" data-followers="6093" data-views="4438">
+                <article class="influencer-card gb-creator-hidden" id="creator-18" data-rank="18" data-followers="49543" data-views="100944">
+
+                    <div class="profile-col">
+                    <div class="profile-panel">
+                        <div class="profile-header-row">
+                            <div class="avatar-wrap">
+                                <div class="ig-avatar-clip">
+                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/soulsphere3/embed/" loading="lazy" scrolling="no" title="Prasanna Bhavani | Mom Blogger | Family | Lifestyle | UK on Instagram"></iframe>
+                                </div>
+                            </div>
+                            <div class="profile-header-info">
+                                <h3>18. Prasanna Bhavani | Mom Blogger | Family | Lifestyle | UK</h3>
+                                <div class="profile-links">
+                                    <div class="link-row">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                                            <circle cx="12" cy="12" r="4" />
+                                            <circle cx="17.5" cy="6.5" r="1" />
+                                        </svg>
+                                        <a href="https://instagram.com/soulsphere3" target="_blank" rel="nofollow">@soulsphere3</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bio-box"><div class="bio-text">Mom | Parenting • Lifestyle • Family • UGC Best Family &amp; Parenting Influencer Award ‘25 &amp; 26’🏆  📩 Brand Collaborations</div></div>
+
+                        <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
+                    </div>
+
+                        <div class="stat-card stat-lg span-2 reels-section">
+                            <p class="stat-title">Top Performing Reels</p>
+                            <div class="reels-list">
+                            <a class="reel-item" href="https://www.instagram.com/reel/DZpNhaLq2ME/" target="_blank" rel="nofollow noopener">
+                                <span class="reel-caption">Gentle care, soft skin, and happy baby moments 💛
+
+So happy to discover the Aveeno Baby range at Apollo Pharmacy’s Baby Carnival 
+✨ 
+
+We instantly loved how gentle and comforting the products felt on m...</span>
+                                <span class="reel-views">2.7M</span>
+                            </a>
+                            <a class="reel-item" href="https://www.instagram.com/reel/DXkCTnoEva_/" target="_blank" rel="nofollow noopener">
+                                <span class="reel-caption">Cooking isn’t just about food… it’s about care and love.❤️ 
+That’s why I trust Freedom Oil for my family ✨
+
+Powered by Freedom Oil | Featured on Hybiz TV
+
+#FreedomOil #HybizTV #MadeWithLove #CookingWi...</span>
+                                <span class="reel-views">109.0k</span>
+                            </a>
+                            <a class="reel-item" href="https://www.instagram.com/reel/DRRqgpIiVT9/" target="_blank" rel="nofollow noopener">
+                                <span class="reel-caption">Proud to be part of the Preemethon by Ankura Hospital, a walk held across 6 cities to raise awareness about prematurity and the importance of timely neonatal care. 🙏🏻
+
+With support from Aayu Foundatio...</span>
+                                <span class="reel-views">63.1k</span>
+                            </a>
+                            <a class="reel-item" href="https://www.instagram.com/reel/DY9Yi8QK5_z/" target="_blank" rel="nofollow noopener">
+                                <span class="reel-caption">I’ve unlocked the rhythm with Freedom Sunflower Oil! Now, I’m throwing an OPEN CHALLENGE to all my followers to recreate the #FreedomHookstep. Let’s see who brings the most energy to the floor!
+
+How t...</span>
+                                <span class="reel-views">78.5k</span>
+                            </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
+                        <div class="stat-card stat-sm">
+                            <span class="label">Followers / Subscribers</span>
+                            <span class="value">49.5k</span>
+                        </div>
+
+                        <div class="stat-card stat-sm">
+                            <span class="label">Eng Rate</span>
+                            <span class="value">0.57%</span>
+                        </div>
+
+                        <div class="stat-card stat-sm">
+                            <span class="label">Avg. Views</span>
+                            <span class="value">100.9k</span>
+                        </div>
+
+                        <div class="stat-card stat-sm">
+                            <span class="label">Audience Authenticity</span>
+                            <span class="value">65%</span>
+                        </div>
+
+                        <div class="stat-card stat-lg span-2 brand-collab-card">
+                            <p class="stat-title">Brand Collaboration</p>
+                            <div class="brand-collab-scroll">
+                                <div class="brand-collab-row">
+                            <div class="brand-card">
+                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="Ankura Hospitals" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">AH</span></div>
+                                <div class="brand-card-info">
+                                    <p class="brand-card-name" title="Ankura Hospitals">Ankura Hospitals</p>
+                                    <p class="brand-card-handle">@ankurahospitals</p>
+                                </div>
+                            </div>
+                            <div class="brand-card">
+                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="Aveeno Baby India" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">AB</span></div>
+                                <div class="brand-card-info">
+                                    <p class="brand-card-name" title="Aveeno Baby India">Aveeno Baby India</p>
+                                    <p class="brand-card-handle">@aveenobaby_india</p>
+                                </div>
+                            </div>
+                            <div class="brand-card">
+                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="Freedom Healthy Oil" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">FH</span></div>
+                                <div class="brand-card-info">
+                                    <p class="brand-card-name" title="Freedom Healthy Oil">Freedom Healthy Oil</p>
+                                    <p class="brand-card-handle">@freedomhealthyoil</p>
+                                </div>
+                            </div>
+                            <div class="brand-card">
+                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="MomcozyIndia" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">M</span></div>
+                                <div class="brand-card-info">
+                                    <p class="brand-card-name" title="MomcozyIndia">MomcozyIndia</p>
+                                    <p class="brand-card-handle">@momcozyindia</p>
+                                </div>
+                            </div>
+                            <div class="brand-card">
+                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="ORGANIC CREAMERY BY ICEBERG" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">OC</span></div>
+                                <div class="brand-card-info">
+                                    <p class="brand-card-name" title="ORGANIC CREAMERY BY ICEBERG">ORGANIC CREAMERY BY ICEBERG</p>
+                                    <p class="brand-card-handle">@organic_creamery</p>
+                                </div>
+                            </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card stat-lg locked">
+                            <p class="stat-title">Audience by Gender</p>
+                            <div class="stat-content">
+                                <p class="bar-caption">Male 30% &middot; Female 60%</p>
+                                <div class="bar-row male"><div class="fill" style="width:30%"></div></div>
+                                <div class="bar-row female"><div class="fill" style="width:60%"></div></div>
+                            </div>
+                            <div class="lock-overlay">
+                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
+                            </div>
+                        </div>
+
+                        <div class="stat-card stat-lg locked">
+                            <p class="stat-title">Audience Demographics</p>
+                            <div class="stat-content">
+                                <div class="taxonomy-block">
+                                    <p class="taxonomy-subtitle">By City</p>
+                                    <div class="tag-chips"><span class="tag-chip">Hyderabad</span></div>
+                                </div>
+                                <div class="taxonomy-block">
+                                    <p class="taxonomy-subtitle">By Age</p>
+                                    <div class="location-list">
+                                <div class="location-row">
+                                    <div class="location-top"><span>13-17</span><span class="pct">10.0%</span></div>
+                                    <div class="location-track"><div class="fill" style="width:10.0%"></div></div>
+                                </div>
+                                <div class="location-row">
+                                    <div class="location-top"><span>18-24</span><span class="pct">20.0%</span></div>
+                                    <div class="location-track"><div class="fill" style="width:20.0%"></div></div>
+                                </div>
+                                <div class="location-row">
+                                    <div class="location-top"><span>25-34</span><span class="pct">40.0%</span></div>
+                                    <div class="location-track"><div class="fill" style="width:40.0%"></div></div>
+                                </div>
+                                <div class="location-row">
+                                    <div class="location-top"><span>35-44</span><span class="pct">20.0%</span></div>
+                                    <div class="location-track"><div class="fill" style="width:20.0%"></div></div>
+                                </div>
+                                <div class="location-row">
+                                    <div class="location-top"><span>45+</span><span class="pct">10.0%</span></div>
+                                    <div class="location-track"><div class="fill" style="width:10.0%"></div></div>
+                                </div></div>
+                                </div>
+                            </div>
+                            <div class="lock-overlay">
+                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+                <article class="influencer-card gb-creator-hidden" id="creator-19" data-rank="19" data-followers="1903" data-views="6390">
+
+                    <div class="profile-col">
+                    <div class="profile-panel">
+                        <div class="profile-header-row">
+                            <div class="avatar-wrap">
+                                <div class="ig-avatar-clip">
+                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/samhiii.diaries_/embed/" loading="lazy" scrolling="no" title="Samhitha 🎀 on Instagram"></iframe>
+                                </div>
+                            </div>
+                            <div class="profile-header-info">
+                                <h3>19. Samhitha 🎀</h3>
+                                <div class="profile-links">
+                                    <div class="link-row">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                                            <circle cx="12" cy="12" r="4" />
+                                            <circle cx="17.5" cy="6.5" r="1" />
+                                        </svg>
+                                        <a href="https://instagram.com/samhiii.diaries_" target="_blank" rel="nofollow">@samhiii.diaries_</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bio-box"><div class="bio-text">♡A little bit of travel, a little bit of lifestyle, lots of discoveries - all in one diary✨️ ● Lifestyle 🎀 | UGC 🎥 💌 DM for collaborations 📍Hyderabad</div></div>
+
+                        <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
+                    </div>
+
+                    </div>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
+                        <div class="stat-card stat-sm">
+                            <span class="label">Followers / Subscribers</span>
+                            <span class="value">1.9k</span>
+                        </div>
+
+                        <div class="stat-card stat-sm">
+                            <span class="label">Eng Rate</span>
+                            <span class="value">2.83%</span>
+                        </div>
+
+                        <div class="stat-card stat-sm">
+                            <span class="label">Avg. Views</span>
+                            <span class="value">6.4k</span>
+                        </div>
+
+                        <div class="stat-card stat-sm">
+                            <span class="label">Audience Authenticity</span>
+                            <span class="value">0%</span>
+                        </div>
+
+                        <div class="stat-card stat-lg locked">
+                            <p class="stat-title">Audience by Gender</p>
+                            <div class="stat-content">
+                                <p class="bar-caption">Male 0% &middot; Female 0%</p>
+                                <div class="bar-row male"><div class="fill" style="width:0%"></div></div>
+                                <div class="bar-row female"><div class="fill" style="width:0%"></div></div>
+                            </div>
+                            <div class="lock-overlay">
+                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
+                            </div>
+                        </div>
+
+                        <div class="stat-card stat-lg locked">
+                            <p class="stat-title">Audience Demographics</p>
+                            <div class="stat-content">
+                                <div class="taxonomy-block">
+                                    <p class="taxonomy-subtitle">By City</p>
+                                    <p class="bar-caption">No primary city data yet.</p>
+                                </div>
+                                <div class="taxonomy-block">
+                                    <p class="taxonomy-subtitle">By Age</p>
+                                    <div class="location-list"></div>
+                                </div>
+                            </div>
+                            <div class="lock-overlay">
+                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+                <article class="influencer-card gb-creator-hidden" id="creator-20" data-rank="20" data-followers="6093" data-views="4438">
 
                     <div class="profile-col">
                     <div class="profile-panel">
@@ -3542,7 +4020,7 @@ As a breastfeeding mom, I didn’t realise how important my own nutrition was un
                                 </div>
                             </div>
                             <div class="profile-header-info">
-                                <h3>19. Pooja Sharma</h3>
+                                <h3>20. Pooja Sharma</h3>
                                 <div class="profile-links">
                                     <div class="link-row">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3556,7 +4034,7 @@ As a breastfeeding mom, I didn’t realise how important my own nutrition was un
                             </div>
                         </div>
 
-                        <div class="bio-box"><div class="bio-text">Pooja | Lifestyle Creator ✨ Lifestyle • Beauty • Fashion • Food 📍 Hyderabad 📩 Collaborations,UGC~DM little one’s world → @vanyahundet</div></div>
+                        <div class="bio-box"><div class="bio-text">Pooja Sharma specializes in domestic lifestyle storytelling that centers on the intersection of modern parenting and daily rituals. Her content captures the warmth of home living through polished, authentic glimpses into family life and nutritional choices. Given her expertise in highlighting products for both children and health-conscious households, she is an ideal partner for brands in the baby care, home goods, and wellness sectors.</div></div>
 
                         <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
                     </div>
@@ -3602,6 +4080,23 @@ Moms, motherhood, baby</span>
 
                     <div class="stats-grid">
 
+                        <div class="stat-card collab-cost-card">
+                            <div class="collab-cost-head">
+                                <div class="collab-cost-heading">
+                                    <p class="collab-cost-title">Cost to collaborate</p>
+                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
+                                </div>
+                                <a href="#" class="collab-cost-btn">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                                    </svg>
+                                    Unlock rates
+                                </a>
+                            </div>
+                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
+                            </div>
+                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">6.1k</span>
@@ -3674,186 +4169,13 @@ Moms, motherhood, baby</span>
 
                     </div>
                 </article>
-                <article class="influencer-card gb-creator-hidden" id="creator-20" data-rank="20" data-followers="8641" data-views="544628">
-
-                    <div class="profile-col">
-                    <div class="profile-panel">
-                        <div class="profile-header-row">
-                            <div class="avatar-wrap">
-                                <div class="ig-avatar-clip">
-                                    <iframe class="ig-avatar-iframe" src="https://www.instagram.com/twomarriedbachelors/embed/" loading="lazy" scrolling="no" title="Mansi and Harshit on Instagram"></iframe>
-                                </div>
-                            </div>
-                            <div class="profile-header-info">
-                                <h3>20. Mansi and Harshit</h3>
-                                <div class="profile-links">
-                                    <div class="link-row">
-                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                            <rect x="2" y="2" width="20" height="20" rx="5" />
-                                            <circle cx="12" cy="12" r="4" />
-                                            <circle cx="17.5" cy="6.5" r="1" />
-                                        </svg>
-                                        <a href="https://instagram.com/twomarriedbachelors" target="_blank" rel="nofollow">@twomarriedbachelors</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="bio-box"><div class="bio-text">Mansi and Harshit bring a dynamic, dual-perspective approach to fitness content, blending high-energy movement with relatable lifestyle integration. Their videos emphasize practical training routines alongside wellness habits, maintaining a polished yet authentic aesthetic that keeps viewers engaged. They are a natural fit for fitness apparel, nutritional supplement, and wellness brands that need creators capable of demonstrating product utility within an active, everyday context.</div></div>
-
-                        <a href="#" class="full-profile-btn primary-btn bg-primary has-arrow">Get Contact Details</a>
-                    </div>
-
-                        <div class="stat-card stat-lg span-2 reels-section">
-                            <p class="stat-title">Top Performing Reels</p>
-                            <div class="reels-list">
-                            <a class="reel-item" href="https://www.instagram.com/reel/DbLU0DvxJ1y/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">Periods aren’t easy. 😮‍💨
-
-You may not be able to take away the cramps, but you can make someone feel a little more loved. ❤️
-
-Sometimes, it’s not about grand gestures.it’s about remembering their favo...</span>
-                                <span class="reel-views">799.7k</span>
-                            </a>
-                            <a class="reel-item" href="https://www.instagram.com/reel/DJYUxJ_RDMq/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">Tokyo vibes in JP Nagar? Yes, please! Taiki brings Japan to Bangalore with cozy cabins, moody lights, and food that speaks to your soul—ramen, sushi, mocktails, and the dreamiest desserts 🤌🏻✨
-
-#taiki ...</span>
-                                <span class="reel-views">22.4k</span>
-                            </a>
-                            <a class="reel-item" href="https://www.instagram.com/reel/DQ_r3QhEbSL/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">Bedroom wellness is a part of overall wellness — and it’s time we talk about it openly. 🌿
-MyMuse Groove+ is designed to help couples connect, communicate, and celebrate intimacy — the mindful way.
-
-Us...</span>
-                                <span class="reel-views">21.0k</span>
-                            </a>
-                            <a class="reel-item" href="https://www.instagram.com/reel/DK60SE6x0xD/" target="_blank" rel="nofollow noopener">
-                                <span class="reel-caption">So grounded😍😍❤️‍🔥
-
-#reels #fyp #explore #reelsinstagram #viralbhayani #paparazzi #paps #celebrity #famouscelebrities #humble #downtoearth #viral #funny #meme #memes #trending #trend</span>
-                                <span class="reel-views">11.2k</span>
-                            </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="stats-grid">
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Followers / Subscribers</span>
-                            <span class="value">8.6k</span>
-                        </div>
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Eng Rate</span>
-                            <span class="value">209.43%</span>
-                        </div>
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Avg. Views</span>
-                            <span class="value">544.6k</span>
-                        </div>
-
-                        <div class="stat-card stat-sm">
-                            <span class="label">Audience Authenticity</span>
-                            <span class="value">70%</span>
-                        </div>
-
-                        <div class="stat-card stat-lg span-2 brand-collab-card">
-                            <p class="stat-title">Brand Collaboration</p>
-                            <div class="brand-collab-scroll">
-                                <div class="brand-collab-row">
-                            <div class="brand-card">
-                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="IGP" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">I</span></div>
-                                <div class="brand-card-info">
-                                    <p class="brand-card-name" title="IGP">IGP</p>
-                                    <p class="brand-card-handle">@igpcom</p>
-                                </div>
-                            </div>
-                            <div class="brand-card">
-                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="MyMuse | Bedroom Wellness" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">M|</span></div>
-                                <div class="brand-card-info">
-                                    <p class="brand-card-name" title="MyMuse | Bedroom Wellness">MyMuse | Bedroom Wellness</p>
-                                    <p class="brand-card-handle">@mymuse.in</p>
-                                </div>
-                            </div>
-                            <div class="brand-card">
-                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="MYPB ®" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">M®</span></div>
-                                <div class="brand-card-info">
-                                    <p class="brand-card-name" title="MYPB ®">MYPB ®</p>
-                                    <p class="brand-card-handle">@mypb.co.in</p>
-                                </div>
-                            </div>
-                            <div class="brand-card">
-                                <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="Taiki" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none">T</span></div>
-                                <div class="brand-card-info">
-                                    <p class="brand-card-name" title="Taiki">Taiki</p>
-                                    <p class="brand-card-handle">@taiki.india</p>
-                                </div>
-                            </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="stat-card stat-lg locked">
-                            <p class="stat-title">Audience by Gender</p>
-                            <div class="stat-content">
-                                <p class="bar-caption">Male 40% &middot; Female 55%</p>
-                                <div class="bar-row male"><div class="fill" style="width:40%"></div></div>
-                                <div class="bar-row female"><div class="fill" style="width:55%"></div></div>
-                            </div>
-                            <div class="lock-overlay">
-                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
-                            </div>
-                        </div>
-
-                        <div class="stat-card stat-lg locked">
-                            <p class="stat-title">Audience Demographics</p>
-                            <div class="stat-content">
-                                <div class="taxonomy-block">
-                                    <p class="taxonomy-subtitle">By City</p>
-                                    <div class="tag-chips"><span class="tag-chip">Hyderabad</span>
-                            <span class="tag-chip">Bangalore</span></div>
-                                </div>
-                                <div class="taxonomy-block">
-                                    <p class="taxonomy-subtitle">By Age</p>
-                                    <div class="location-list">
-                                <div class="location-row">
-                                    <div class="location-top"><span>13-17</span><span class="pct">10.0%</span></div>
-                                    <div class="location-track"><div class="fill" style="width:10.0%"></div></div>
-                                </div>
-                                <div class="location-row">
-                                    <div class="location-top"><span>18-24</span><span class="pct">25.0%</span></div>
-                                    <div class="location-track"><div class="fill" style="width:25.0%"></div></div>
-                                </div>
-                                <div class="location-row">
-                                    <div class="location-top"><span>25-34</span><span class="pct">35.0%</span></div>
-                                    <div class="location-track"><div class="fill" style="width:35.0%"></div></div>
-                                </div>
-                                <div class="location-row">
-                                    <div class="location-top"><span>35-44</span><span class="pct">20.0%</span></div>
-                                    <div class="location-track"><div class="fill" style="width:20.0%"></div></div>
-                                </div>
-                                <div class="location-row">
-                                    <div class="location-top"><span>45+</span><span class="pct">10.0%</span></div>
-                                    <div class="location-track"><div class="fill" style="width:10.0%"></div></div>
-                                </div></div>
-                                </div>
-                            </div>
-                            <div class="lock-overlay">
-                                <button type="button" class="unlock-btn">Start a Free Trial to Unlock</button>
-                            </div>
-                        </div>
-
-                    </div>
-                </article>
                                 </div>
                         <div class="gb-show-more-wrap">
                             <button type="button" class="gb-cta-panel-btn" id="gbShowMore">Show More Influencers</button>
                         </div>
 
           <h2><span id="conclusion">Conclusion </span></h2>
-          <p>Home And Living UGC creators in Telangana shape trends, influence consumer choices, and drive real engagement at scale. Their authentic connection with local and global audiences makes them vital partners for brands looking to elevate their presence.</p>
+          <p>Home And Living creators in Telangana shape trends, influence consumer choices, and drive real engagement at scale. Their authentic connection with local and global audiences makes them vital partners for brands looking to elevate their presence.</p>
           <p>Collaborating with these creators gives brands increased visibility, credibility, and access to an engaged community that trusts their opinions — whether the goal is launching a new product, boosting sign-ups, or shifting consumer perception.</p>
           <p>Vidzy, as a leading UGC agency, helps brands connect with the most influential and authentic creators to produce engaging content that truly resonates with their audience and drives remarkable results.</p>
           <p>Want to accelerate your brand's reach through trusted voices? Let's team up and turn the right creator partnerships into real results.</p>

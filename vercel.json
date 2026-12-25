@@ -1,21 +1,6 @@
 {
   "redirects": [
     {
-      "source": "/blog/top-art-and-photography-ugc-creators-in-delhi.html",
-      "destination": "/blog/top-art-and-photography-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-automotive-ugc-creators-in-kochi.html",
-      "destination": "/blog/top-ugc-creators-in-kochi.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-real-estate-ugc-creators-in-india.html",
-      "destination": "/blog.html",
-      "permanent": true
-    },
-    {
       "source": "/blog/top-macro-automotive-ugc-creators-in-india.html",
       "destination": "/blog.html",
       "permanent": true
@@ -37,21 +22,6 @@
     },
     {
       "source": "/blog/top-macro-education-ugc-creators-in-india.html",
-      "destination": "/blog/top-education-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-education-ugc-creators-in-ahmedabad.html",
-      "destination": "/blog/top-education-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-art-and-photography-ugc-creators-in-gujarat.html",
-      "destination": "/blog/top-art-and-photography-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-education-ugc-creators-in-telangana.html",
       "destination": "/blog/top-education-ugc-creators-in-india.html",
       "permanent": true
     },
@@ -108,31 +78,6 @@
     {
       "source": "/blog/top-macro-food-ugc-creators-in-india.html",
       "destination": "/blog.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-art-and-photography-ugc-creators-in-chennai.html",
-      "destination": "/blog/top-art-and-photography-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-male-automotive-ugc-creators-in-mumbai.html",
-      "destination": "/blog/top-male-automotive-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-ugc-creators-in-andaman-and-nicobar-islands.html",
-      "destination": "/blog.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-travel-ugc-creators-in-andhra-pradesh.html",
-      "destination": "/blog/top-ugc-creators-in-andhra-pradesh.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-automotive-ugc-creators-in-tamil-nadu.html",
-      "destination": "/blog/top-ugc-creators-in-tamil-nadu.html",
       "permanent": true
     },
     {
@@ -301,21 +246,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/top-food-ugc-creators-in-andhra-pradesh.html",
-      "destination": "/blog/top-ugc-creators-in-andhra-pradesh.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-male-food-ugc-creators-in-chennai.html",
-      "destination": "/blog/top-male-food-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-finance-ugc-creators-in-delhi.html",
-      "destination": "/blog/top-ugc-creators-in-delhi.html",
-      "permanent": true
-    },
-    {
       "source": "/blog/top-male-home-and-living-ugc-creators-in-jaipur.html",
       "destination": "/blog/top-male-home-and-living-ugc-creators-in-india.html",
       "permanent": true
@@ -376,16 +306,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/top-home-and-living-ugc-creators-in-nagpur.html",
-      "destination": "/blog/top-home-and-living-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-health-ugc-creators-in-mumbai.html",
-      "destination": "/blog/top-health-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
       "source": "/blog/top-spirituality-ugc-creators-in-hyderabad.html",
       "destination": "/blog/top-ugc-creators-in-hyderabad.html",
       "permanent": true
@@ -418,11 +338,6 @@
     {
       "source": "/blog/top-macro-beauty-ugc-creators-in-india.html",
       "destination": "/blog.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-home-and-living-ugc-creators-in-himachal-pradesh.html",
-      "destination": "/blog/top-home-and-living-ugc-creators-in-india.html",
       "permanent": true
     },
     {
@@ -571,11 +486,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/top-female-home-and-living-ugc-creators-in-bengaluru.html",
-      "destination": "/blog/top-female-home-and-living-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
       "source": "/blog/top-entertainment-ugc-creators-in-haryana.html",
       "destination": "/blog/top-entertainment-ugc-creators-in-india.html",
       "permanent": true
@@ -631,16 +541,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/top-advices-and-relationship-ugc-creators-in-jaipur.html",
-      "destination": "/blog/top-ugc-creators-in-jaipur.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-stays-and-hospitality-ugc-creators-in-kolkata.html",
-      "destination": "/blog/top-ugc-creators-in-kolkata.html",
-      "permanent": true
-    },
-    {
       "source": "/blog/top-food-ugc-creators-in-uttarakhand.html",
       "destination": "/blog/top-ugc-creators-in-uttarakhand.html",
       "permanent": true
@@ -673,11 +573,6 @@
     {
       "source": "/blog/top-religion-and-spirituality-ugc-creators-in-gujarat.html",
       "destination": "/blog/top-religion-and-spirituality-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-health-ugc-creators-in-delhi.html",
-      "destination": "/blog/top-health-ugc-creators-in-india.html",
       "permanent": true
     },
     {
@@ -818,21 +713,6 @@
     {
       "source": "/blog/top-male-sports-ugc-creators-in-india.html",
       "destination": "/blog/top-sports-ugc-creators-in-india.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-home-chef-or-recipe-creator-ugc-creators-in-pune.html",
-      "destination": "/blog/top-ugc-creators-in-pune.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-parenting-and-family-ugc-creators-in-delhi.html",
-      "destination": "/blog/top-ugc-creators-in-delhi.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog/top-fashion-ugc-creators-in-jharkhand.html",
-      "destination": "/blog/top-ugc-creators-in-jharkhand.html",
       "permanent": true
     },
     {
